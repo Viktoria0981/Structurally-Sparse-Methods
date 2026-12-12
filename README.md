@@ -25,8 +25,6 @@
 | --- | --- |
 | `article.pdf` | Работа |
 | `article.tex` | LaTeX-исходник работы|
-| `semester-report.pdf` | Отчёт о работе |
-| `semester-report.tex` | LaTeX-исходник отчёта |
 
 ## Основная литература
 
